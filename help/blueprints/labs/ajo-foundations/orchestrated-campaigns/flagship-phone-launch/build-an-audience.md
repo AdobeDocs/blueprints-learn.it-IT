@@ -31,7 +31,7 @@ Nei passaggi successivi creerai il pubblico di destinazione per la campagna, ovv
 ![Genera etichetta pubblico impostata su Linee attive con Apple](assets/build-an-audience-set-label.png)
 
 
-## Seleziona dimensione di targeting
+## Dimensione targeting Select
 
 Il passaggio successivo consiste nel selezionare la **dimensione di targeting** (ovvero la tabella su cui si desidera eseguire la query). Effettua le seguenti operazioni:
 
@@ -41,7 +41,7 @@ Il passaggio successivo consiste nel selezionare la **dimensione di targeting** 
 
 2. Nella finestra a comparsa, cercare e selezionare la tabella denominata **dep-rel: Customer Line**, quindi fare clic sul pulsante **Confirm**.
 
-![Selezionare la tabella Dep-rel: Customer Line e fare clic su Conferma](assets/build-an-audience-select-customer-line-table.png)
+![Select la tabella Dep-rel: Customer Line e fare clic su Conferma](assets/build-an-audience-select-customer-line-table.png)
 
 >[!NOTE]
 >
@@ -93,7 +93,7 @@ Ora è il momento di scrivere la logica del pubblico utilizzando gli attributi p
 
 1. Fai clic sul pulsante **Aggiungi condizione** e seleziona lo schema **dep-rel:** **Prodotto \[Ricerca]** facendo clic sull&#39;icona **>**
 
-   ![Selezionare lo schema dep-rel: prodotto [Ricerca] facendo clic sull&#39;icona >](assets/build-an-audience-select-product-lookup-schema.png)
+   ![Select lo schema dep-rel: prodotto [Ricerca] facendo clic sull&#39;icona >](assets/build-an-audience-select-product-lookup-schema.png)
 
 
 2. Cerca il campo denominato **Make**, fai clic sui tre punti e seleziona **Distribuzione dei valori**
@@ -102,9 +102,9 @@ Ora è il momento di scrivere la logica del pubblico utilizzando gli attributi p
 
 
 
-3. Prendi nota dei vari valori. Vuoi solo `Apple` e per fortuna non ha 100 ortografie diverse. Fai clic sul **campo Apple** per selezionarlo, quindi fai clic sul **pulsante Seleziona attributo e valore** in alto a destra.
+3. Prendi nota dei vari valori. Vuoi solo `Apple` e per fortuna non ha 100 ortografie diverse. Fai clic sul campo **Apple** per selezionarlo, quindi fai clic sul pulsante **Attributo Select e valore** in alto a destra.
 
-   ![Valore Apple selezionato con il pulsante Seleziona attributo e valore](assets/build-an-audience-select-apple-attribute-value.png)
+   ![Valore Apple selezionato con attributo e pulsante di valore di Select](assets/build-an-audience-select-apple-attribute-value.png)
 
    >[!NOTE]
    >
